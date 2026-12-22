@@ -1,0 +1,31 @@
+file,sample,sites,present,share_pct,ci95_low_pct,ci95_high_pct
+llms.txt,New .com sites,4472,782,17.5,16.4,18.6
+llms.txt,Tranco top 100k,1076,135,12.5,10.7,14.7
+llms.txt,"Tranco top 100k, .com only",508,75,14.8,11.9,18.1
+llms.txt not from a platform default,New .com sites,4472,249,5.6,4.9,6.3
+llms.txt not from a platform default,Tranco top 100k,1076,121,11.2,9.5,13.3
+llms.txt not from a platform default,"Tranco top 100k, .com only",508,68,13.4,10.7,16.6
+llms-full.txt,New .com sites,4472,232,5.2,4.6,5.9
+llms-full.txt,Tranco top 100k,1076,28,2.6,1.8,3.7
+llms-full.txt,"Tranco top 100k, .com only",508,19,3.7,2.4,5.8
+index.md (Markdown copy of the home page),New .com sites,4472,10,0.2,0.1,0.4
+index.md (Markdown copy of the home page),Tranco top 100k,1076,3,0.3,0.1,0.8
+index.md (Markdown copy of the home page),"Tranco top 100k, .com only",508,3,0.6,0.2,1.7
+Markdown alternate link on the home page,New .com sites,4472,15,0.3,0.2,0.6
+Markdown alternate link on the home page,Tranco top 100k,1076,6,0.6,0.3,1.2
+Markdown alternate link on the home page,"Tranco top 100k, .com only",508,2,0.4,0.1,1.4
+Any Markdown copy (index.md or alternate link),New .com sites,4472,21,0.5,0.3,0.7
+Any Markdown copy (index.md or alternate link),Tranco top 100k,1076,8,0.7,0.4,1.5
+Any Markdown copy (index.md or alternate link),"Tranco top 100k, .com only",508,4,0.8,0.3,2.0
+/.well-known/api-catalog,New .com sites,4472,7,0.2,0.1,0.3
+/.well-known/api-catalog,Tranco top 100k,1076,3,0.3,0.1,0.8
+/.well-known/api-catalog,"Tranco top 100k, .com only",508,2,0.4,0.1,1.4
+"Any agent file (llms.txt, llms-full.txt, Markdown copy or api-catalog)",New .com sites,4472,786,17.6,16.5,18.7
+"Any agent file (llms.txt, llms-full.txt, Markdown copy or api-catalog)",Tranco top 100k,1076,138,12.8,11.0,15.0
+"Any agent file (llms.txt, llms-full.txt, Markdown copy or api-catalog)","Tranco top 100k, .com only",508,77,15.2,12.3,18.5
+robots.txt (any valid file),New .com sites,4472,2929,65.5,64.1,66.9
+robots.txt (any valid file),Tranco top 100k,1076,876,81.4,79.0,83.6
+robots.txt (any valid file),"Tranco top 100k, .com only",508,425,83.7,80.2,86.6
+robots.txt that names at least one AI crawler,New .com sites,4472,244,5.5,4.8,6.2
+robots.txt that names at least one AI crawler,Tranco top 100k,1076,163,15.1,13.1,17.4
+robots.txt that names at least one AI crawler,"Tranco top 100k, .com only",508,85,16.7,13.7,20.2

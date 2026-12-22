@@ -1,0 +1,41 @@
+engine,source_type,answers,answers_citing,answers_citing_pct
+ChatGPT,Own site,530,7,1.3
+ChatGPT,Reddit,530,22,4.2
+ChatGPT,YouTube,530,0,0.0
+ChatGPT,LinkedIn,530,9,1.7
+ChatGPT,Wikipedia,530,2,0.4
+ChatGPT,Medium,530,0,0.0
+ChatGPT,Review and directory sites,530,94,17.7
+ChatGPT,News and business media,530,5,0.9
+ChatGPT,Listicle-style pages,530,252,47.5
+ChatGPT,All other pages,530,298,56.2
+Claude,Own site,500,3,0.6
+Claude,Reddit,500,0,0.0
+Claude,YouTube,500,0,0.0
+Claude,LinkedIn,500,2,0.4
+Claude,Wikipedia,500,1,0.2
+Claude,Medium,500,4,0.8
+Claude,Review and directory sites,500,99,19.8
+Claude,News and business media,500,46,9.2
+Claude,Listicle-style pages,500,461,92.2
+Claude,All other pages,500,434,86.8
+Gemini,Own site,516,6,1.2
+Gemini,Reddit,516,56,10.9
+Gemini,YouTube,516,28,5.4
+Gemini,LinkedIn,516,6,1.2
+Gemini,Wikipedia,516,5,1.0
+Gemini,Medium,516,15,2.9
+Gemini,Review and directory sites,516,129,25.0
+Gemini,News and business media,516,34,6.6
+Gemini,Listicle-style pages,516,391,75.8
+Gemini,All other pages,516,430,83.3
+Perplexity,Own site,540,5,0.9
+Perplexity,Reddit,540,285,52.8
+Perplexity,YouTube,540,122,22.6
+Perplexity,LinkedIn,540,146,27.0
+Perplexity,Wikipedia,540,1,0.2
+Perplexity,Medium,540,6,1.1
+Perplexity,Review and directory sites,540,219,40.6
+Perplexity,News and business media,540,37,6.9
+Perplexity,Listicle-style pages,540,470,87.0
+Perplexity,All other pages,540,484,89.6

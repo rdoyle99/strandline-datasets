@@ -1,0 +1,12 @@
+vendor,printed_price_for_every_session_at_50000,why_not,pricing_page
+Microsoft Clarity,yes ($0),,https://learn.microsoft.com/en-us/clarity/faq
+PostHog,yes ($172.50 usage pricing),,https://posthog.com/pricing
+Lucky Orange,yes ($199 billed annually),,https://www.luckyorange.com/pricing
+Mouseflow,yes (EUR 319 billed annually),,https://mouseflow.com/pricing/
+LogRocket,yes ($333 billed annually; Core),,https://logrocket.com/pricing
+OpenReplay,"yes ($5.95 per 1,000 sessions on Serverless, $297.50 by our arithmetic)",,https://openreplay.com/pricing.html
+Hotjar (Contentsquare),no,Free records 5% of sessions (max. 10k) and Growth 15% (min. 20k); Pro and Enterprise capture up to 100% at a custom price,https://contentsquare.com/pricing/
+FullStory,no,Free covers 30000 sessions; paid plans are quote-only,https://www.fullstory.com/pricing/
+Amplitude,no,Free and Plus include 10000 replays; Growth is a custom price,https://amplitude.com/pricing
+Sentry,no,plans print 50 replays; more replays are printed only as a starting rate (from $0.00375 a replay) and priced in a calculator drawn in the browser that this study did not read,https://sentry.io/pricing/
+Harvv,no,bills events not sessions (its page puts a typical visit at 15 to 25 events),https://harvv.com/pricing

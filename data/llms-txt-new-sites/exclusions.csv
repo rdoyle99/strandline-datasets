@@ -1,0 +1,20 @@
+class,rule,new_sites,established_sites
+challenge,C1 bot challenge page,48,1
+placeholder,H1 coming-soon or construction title,444,2
+placeholder,H2 coming-soon or construction wording on a short page,336,0
+placeholder,"H3 server, host or panel default page",112,4
+placeholder,H4 error page served with status 200,25,1
+placeholder,H5 fresh WordPress install (default first post),48,0
+placeholder,"H6 blank page (no text, scripts or images)",52,8
+placeholder,H7 host or builder template found by clustering,110,0
+parked,P1 redirect to ww<n>.<domain> (parking network),5,0
+parked,P3 parking lander script,1249,1
+parked,P4 parking provider host or script on the page,42,4
+parked,P5 parked or registered-only wording,817,3
+parked,P6 registrar or host holding-page wording,120,2
+parked,P7 registrar or parking template found by clustering,116,0
+parked,P8 parking lander with only a consent link,17,0
+redirect_page,R1 meta refresh or script redirect to another domain,31,7
+redirect_page,R2 doorway page that picks a mirror by script,13,0
+for_sale,S1 for-sale wording in title or on a short page,124,3
+for_sale,S2 domain-marketplace link on a short page,18,0

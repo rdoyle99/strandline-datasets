@@ -1,0 +1,7 @@
+group,count,long_conversational_impressions,share_pct
+All long conversational queries,1735,21977,100.0
+The 10 queries with the most impressions,10,7776,35.4
+The top 1% of queries by impressions,17,10148,46.2
+Queries with 1 impression in 90 days,862,862,3.9
+The site with the most long conversational impressions,1,8682,39.5
+The 3 sites with the most long conversational impressions,3,14696,66.9

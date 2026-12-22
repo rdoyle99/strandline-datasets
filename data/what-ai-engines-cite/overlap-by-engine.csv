@@ -1,0 +1,5 @@
+engine,prompt_runs,urls_cited,urls_also_cited_by_another_engine,url_shared_pct,domains_cited,domains_also_cited_by_another_engine,domain_shared_pct
+Claude,474,4092,1348,32.9,3860,1685,43.7
+Gemini,474,5522,1269,23.0,5125,1673,32.6
+Perplexity,474,9079,2067,22.8,8226,2583,31.4
+ChatGPT,474,1403,147,10.5,1265,364,28.8

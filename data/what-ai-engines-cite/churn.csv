@@ -1,0 +1,5 @@
+engine,days_answered,answers,urls_per_answer,day_pairs,urls_cited_day_one,still_cited_next_day,url_retention_pct,day_pairs_both_days_cited,url_retention_both_days_cited_pct,domains_cited_day_one,domains_still_cited_next_day,domain_retention_pct,distinct_prompt_urls_all_days,distinct_urls_per_prompt_all_days,urls_cited_on_one_day_only_pct
+Perplexity,43,430,19.2,410,7841,6453,82.3,410,82.3,7146,6011,84.1,626,62.6,19.0
+Claude,39,390,8.6,356,3112,1441,46.3,352,46.8,2932,1483,50.6,727,72.7,47.2
+ChatGPT,42,420,3.0,260,1182,283,23.9,242,25.5,1068,422,39.5,462,46.2,54.5
+Gemini,42,406,11.7,323,4302,936,21.8,296,24.0,4013,1097,27.3,1975,197.5,65.3

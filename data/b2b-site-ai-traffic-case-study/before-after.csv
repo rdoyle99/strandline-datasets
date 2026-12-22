@@ -1,0 +1,18 @@
+metric,source,before_start,before_end,after_start,after_end,before,after,change,change_pct
+ChatGPT referral visitors,Plausible,2026-08-17,2026-08-30,2026-09-07,2026-09-20,2,46,44,2200.0
+"ChatGPT referral visitors, 7-day check",Plausible,2026-08-24,2026-08-30,2026-09-14,2026-09-20,0,19,19,
+"Referral visitors from other AI assistants (Claude, Gemini, Copilot, Perplexity, DeepSeek)",Plausible,2026-08-17,2026-08-30,2026-09-07,2026-09-20,1,6,5,500.0
+"All visitors, summed over referral sources",Plausible,2026-08-17,2026-08-30,2026-09-07,2026-09-20,795,824,29,3.6
+"Google clicks, whole site",Google Search Console,2026-08-17,2026-08-30,2026-09-07,2026-09-20,134,189,55,41.0
+"Google impressions, whole site",Google Search Console,2026-08-17,2026-08-30,2026-09-07,2026-09-20,12796,18440,5644,44.1
+"Google average position, whole site",Google Search Console,2026-08-17,2026-08-30,2026-09-07,2026-09-20,26.0,19.9,-6.1,-23.5
+"Google clicks, whole site, 7-day check",Google Search Console,2026-08-24,2026-08-30,2026-09-14,2026-09-20,69,94,25,36.2
+"Google clicks, whole site, July window against the after window",Google Search Console,2026-07-06,2026-07-19,2026-09-07,2026-09-20,178,189,11,6.2
+"Google impressions, whole site, 7-day check",Google Search Console,2026-08-24,2026-08-30,2026-09-14,2026-09-20,6433,8957,2524,39.2
+Google clicks on brand-name queries,Google Search Console,2026-08-17,2026-08-30,2026-09-07,2026-09-20,24,31,7,29.2
+Google impressions on brand-name queries,Google Search Console,2026-08-17,2026-08-30,2026-09-07,2026-09-20,412,362,-50,-12.1
+"Bing clicks, whole site",Bing Webmaster Tools,2026-08-17,2026-08-30,2026-09-07,2026-09-20,11,10,-1,-9.1
+"Bing impressions, whole site",Bing Webmaster Tools,2026-08-17,2026-08-30,2026-09-07,2026-09-20,854,1068,214,25.1
+"ChatGPT referral visitors, 94 days before vs 20 days after launch",Plausible,2026-06-01,2026-09-02,2026-09-03,2026-09-22,18,62,44,244.4
+ChatGPT visitors who reached the page shown after a contact form is sent,Plausible,2026-06-01,2026-09-02,2026-09-03,2026-09-22,1,3,2,200.0
+ChatGPT share of all visitors (%),Plausible,2026-08-17,2026-08-30,2026-09-07,2026-09-20,0.3,5.6,5.3,

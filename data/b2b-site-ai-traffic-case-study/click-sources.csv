@@ -1,0 +1,8 @@
+segment,pages_with_impressions_before,pages_with_impressions_after,clicks_before,clicks_after,click_change,impressions_before,impressions_after
+New pages (34),0,33,0,16,16,0,3984
+Older pages already in Google results in August,87,83,135,161,26,13787,14586
+Older pages with no Google impressions in August,0,28,0,12,12,0,966
+Template pages set to noindex on 3 Sep (164),13,43,0,0,0,91,187
+"Older pages, of which: older product pages",22,38,50,99,49,3818,6409
+"Older pages, of which: other older pages",65,73,85,74,-11,9969,9143
+All pages (page-level sum),100,187,135,189,54,13878,19723

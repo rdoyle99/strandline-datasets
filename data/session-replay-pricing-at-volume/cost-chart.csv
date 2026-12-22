@@ -1,0 +1,7 @@
+sessions_per_month,clarity,posthog,luckyorange
+1k,0,0,32
+5k,0,0,72
+10k,0,25,72
+25k,0,85,199
+50k,0,172.5,199
+100k,0,272.5,839

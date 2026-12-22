@@ -1,0 +1,31 @@
+vendor,plan,monthly_price_usd,billing,included,note,pricing_page
+Hot Leads MCP (hotleadsmcp.com),Monthly,97,monthly,every row every morning (no lead count printed),"unmasked emails; web table with CSV export; Claude, ChatGPT and Cursor over MCP plus JSON API; all four signals: Raised money, New exec, Launched, Exhibiting",https://hotleadsmcp.com
+Hot Leads MCP (hotleadsmcp.com),Founding 1-Year Pass,197,once for 12 months,every row every morning (no lead count printed),"first 20 passes at $197 then $297; no recurring billing",https://hotleadsmcp.com
+Hot Leads MCP (hotleadsmcp.com),Annual Team,970,per year,everything in Monthly for a whole team,"billed $970 a year; page says it saves $194 a year against monthly",https://hotleadsmcp.com
+GetLeads,Free,0,free,1000 credits,no card required,https://getleads.io/pricing
+GetLeads,Partner,249,monthly,credits not stated,"labeled 50% off; says apply before 28 November to lock in $249 forever; includes posting about the vendor on LinkedIn 2 times a month",https://getleads.io/pricing
+GetLeads,Unlimited,497,monthly,credits not stated,direct founder support; no posting required,https://getleads.io/pricing
+MoltSets,Free,0,free,1000 enrichment records and 100 search records lifetime,,https://moltsets.com/pricing/
+MoltSets,Solo,27,monthly,1000 enrichment records and 500 search records per 5 hours,unlimited data; personal email included,https://moltsets.com/pricing/
+MoltSets,Pro,97,monthly,15000 enrichment records and 7500 search records per 5 hours,unlimited data; personal email included,https://moltsets.com/pricing/
+MoltSets,Team,397,monthly,150000 enrichment records and 75000 search records per 5 hours,personal email 75k per week,https://moltsets.com/pricing/
+Clay,Free,0,free,500 actions and 100 data credits a month,Clay MCP for Reps on all plans,https://www.clay.com/pricing
+Clay,Launch,60,monthly,"15000 actions a month; 3000 data credits a month on the plan card",starting price on monthly billing ($54 billed annually); headline $167; the FAQ prints 2500 data credits,https://www.clay.com/pricing
+Clay,Growth,205,monthly,40000 actions and 6000 data credits a month,starting price on monthly billing ($185 billed annually); headline $446,https://www.clay.com/pricing
+Lusha,Free,0,free,40 credits a month,,https://www.lusha.com/pricing/
+Lusha,Starter,49.9,monthly,400 credits a month,$37.45 a month billed annually,https://www.lusha.com/pricing/
+Lusha,Pro,69.9,monthly,600 credits a month,$52.45 a month billed annually,https://www.lusha.com/pricing/
+Lusha,Premium,399.9,monthly,3400 credits a month,$299.95 a month billed annually,https://www.lusha.com/pricing/
+Hunter,Free,0,free,50 credits a month,,https://hunter.io/pricing
+Hunter,Starter,49,monthly,2000 credits a month,$34 a month billed yearly; 1 credit is one email found,https://hunter.io/pricing
+Hunter,Growth,149,monthly,10000 credits a month,$104 a month billed yearly,https://hunter.io/pricing
+Hunter,Scale,299,monthly,25000 credits a month,$209 a month billed yearly,https://hunter.io/pricing
+UpLead,Essentials,99,monthly,170 credits a month,$74 a month billed annually (2040 credits a year); extra credits $0.60 each,https://www.uplead.com/pricing/
+UpLead,Plus,199,monthly,400 credits a month,$149 a month billed annually (4800 credits a year); extra credits $0.50 each,https://www.uplead.com/pricing/
+UpLead,Professional,,custom,custom,Let's talk; Buyer Intent Data is Professional only,https://www.uplead.com/pricing/
+Common Room,Essential,2500,billed annually,2500 Prospector credits and up to 100000 contacts,5 seats; Advanced and Enterprise are custom,https://www.commonroom.io/pricing/
+Apollo,Free / Basic / Professional / Custom,,none printed,not printed,"the page text lists the four plans and says credits are pooled and granted at the start of each cycle, with no dollar amount",https://www.apollo.io/pricing
+Crunchbase,none read,,none printed,not printed,"crunchbase.com/pricing returned HTTP 403; its pricing link redirects to a page with only Start Free Trial and Talk With Sales",https://www.crunchbase.com/buy/select-product
+ZoomInfo,custom packages,,none printed,not printed,page offers a Get pricing form; API MCP and CLI is priced on usage,https://www.zoominfo.com/pricing
+Cognism,Standard / Pro / CRM Enrichment,,none printed,"1 credit is one revealed contact",pricing described as tailored,https://www.cognism.com/pricing
+Bombora,none,,none printed,not printed,Speak to an expert,https://bombora.com/pricing/

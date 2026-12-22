@@ -1,0 +1,8 @@
+check_point,removed,share_of_removed_pct,cumulative_share_pct,median_hours_after_assignment
+"First check, same afternoon",2744,47.1,47.1,12.8
+Night 1 re-check,963,16.5,63.7,45.6
+Night 2 re-check,561,9.6,73.3,69.6
+Night 3 re-check,455,7.8,81.1,93.6
+Night 4 re-check,382,6.6,87.7,117.6
+Night 5 re-check,368,6.3,94.0,141.6
+Night 6 re-check,351,6.0,100.0,165.6

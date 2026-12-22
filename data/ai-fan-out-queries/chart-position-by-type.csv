@@ -1,0 +1,13 @@
+label,site_group,query_class,avg_position,impressions
+"All 27 sites, long queries",All 27 sites,Long conversational,14.9,21977
+"All 27 sites, keywords",All 27 sites,Keyword,33.1,318944
+"Free tools, long queries",Free online tools and templates,Long conversational,7.9,10326
+"Free tools, keywords",Free online tools and templates,Keyword,17.4,145348
+"Guide sites, long queries",Single-topic guide sites,Long conversational,13.4,8718
+"Guide sites, keywords",Single-topic guide sites,Keyword,24.9,36491
+"B2B services, long queries",B2B services,Long conversational,13.9,1868
+"B2B services, keywords",B2B services,Keyword,31.5,38830
+"Content sites, long queries",Content sites and blogs,Long conversational,72.2,532
+"Content sites, keywords",Content sites and blogs,Keyword,71.6,50492
+"Directories, long queries",Directories and databases,Long conversational,119.5,533
+"Directories, keywords",Directories and databases,Keyword,47.5,47783

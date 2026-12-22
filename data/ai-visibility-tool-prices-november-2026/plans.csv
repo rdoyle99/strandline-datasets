@@ -1,0 +1,44 @@
+vendor,plan,price_per_month,currency,billing_basis,prompts_printed,count_unit,other_allowance,note,source_page
+Peec AI,Starter,95,USD,monthly,50,prompts,"4,500 AI answers a month; 3 models; 1 project",,https://peec.ai/pricing
+Peec AI,Pro,245,USD,monthly,150,prompts,"13,500 AI answers a month; 3 models; 2 projects",,https://peec.ai/pricing
+Peec AI,Advanced,495,USD,monthly,350,prompts,"31,500 AI answers a month; 3 models; 5 projects",,https://peec.ai/pricing
+Peec AI,Enterprise,,USD,custom,,,custom prompts; up to 26 models,no printed price,https://peec.ai/pricing
+Otterly.AI,Lite,29,EUR,monthly toggle,16,prompts,"2,000 credits a month; 4 of 7 engines",priced in euros,https://otterly.ai/pricing
+Otterly.AI,Standard,189,EUR,monthly toggle,120,prompts,"15,000 credits a month; 4 of 7 engines",priced in euros,https://otterly.ai/pricing
+Otterly.AI,Premium,489,EUR,monthly toggle,403,prompts,"50,000 credits a month; 4 of 7 engines",priced in euros,https://otterly.ai/pricing
+Otterly.AI,Enterprise,,EUR,custom,,,"from 1,000 prompts",no printed price,https://otterly.ai/pricing
+Scrunch,Core,250,USD,monthly,,,"15,000 responses a month; 8 LLMs; 10 pages generated a month; 1 brand",prompt count not printed; 7-day free trial,https://scrunch.com/pricing/
+Scrunch,Enterprise,,USD,custom,,,custom responses; 9 LLMs,no printed price,https://scrunch.com/pricing/
+Profound,Enterprise,,USD,custom,,,prompts tracked: custom; up to 10 answer engines,Starter $399 and Growth $499 retired September 2026 per the page FAQ (updated 16 Nov 2026); no printed price,https://www.tryprofound.com/pricing
+Search Atlas,Starter,99,USD,monthly,,,"50,000 Universal Credits; AI Visibility 1 project, 1 provider, 500 credits",prompt count not printed,https://searchatlas.com/pricing/
+Search Atlas,Growth,199,USD,monthly,,,"120,000 Universal Credits; AI Visibility 2 projects, 3,500 credits; 3 AI platforms",prompt count not printed,https://searchatlas.com/pricing/
+Search Atlas,Pro,399,USD,monthly,,,"400,000 Universal Credits; AI Visibility 4 projects, 20,000 credits; 7 AI platforms",prompt count not printed,https://searchatlas.com/pricing/
+Search Atlas,Agency,999,USD,monthly from,,,"1,000,000+ Universal Credits; AI Visibility 50,000 credits",from price; prompt count not printed,https://searchatlas.com/pricing/
+Surfer,Discovery,49,USD,billed yearly (monthly equivalent),0,prompts,120 documents; tracks 10 pages,no prompt tracking on this plan,https://surfer.ai/pricing/
+Surfer,AI Search Analytics,95,USD,billed yearly (monthly equivalent),50,prompts,5 brand spaces; daily refresh,Cyber Week price $66.42 printed on read date; list price recorded,https://surfer.ai/pricing/
+Surfer,Standard,119,USD,billed yearly (monthly equivalent),25,prompts,360 documents; weekly refresh,Cyber Week price $83.16 printed on read date; list price recorded,https://surfer.ai/pricing/
+Surfer,Pro,219,USD,billed yearly (monthly equivalent),50,prompts,360 documents; 5 brand spaces; daily refresh,Cyber Week price $152.88 printed on read date; list price recorded,https://surfer.ai/pricing/
+Surfer,Peace of Mind,359,USD,billed yearly (monthly equivalent),100,prompts,unlimited documents; daily refresh,Cyber Week price $251.16 printed on read date; list price recorded,https://surfer.ai/pricing/
+Surfer,Enterprise,,USD,custom,,,custom limits,no printed price,https://surfer.ai/pricing/
+Frase,Starter,49,USD,monthly list (page shows $39 billed yearly),20,prompts,10 articles and 50 audit pages a month; ChatGPT and Google AI,yearly $39 a month,https://www.frase.io/pricing
+Frase,Professional,129,USD,monthly list (page shows $103 billed yearly),50,prompts,40 articles and 250 audit pages a month; adds Perplexity,yearly $103 a month,https://www.frase.io/pricing
+Frase,Scale,299,USD,monthly list (page shows $239 billed yearly),75,prompts,"100 articles and 1,000 audit pages a month; 6 engines",yearly $239 a month,https://www.frase.io/pricing
+Frase,Enterprise,,USD,custom,,,custom limits,no printed price,https://www.frase.io/pricing
+Clearscope,Essentials,129,USD,monthly,50,tracked queries,50 pages; 20 monthly Discoveries; 20 monthly Drafts; ChatGPT and Gemini,14-day free trial,https://www.clearscope.io/pricing
+Clearscope,Business,399,USD,monthly,300,tracked queries,300 pages; 50 monthly Discoveries; 20 monthly Drafts,14-day free trial,https://www.clearscope.io/pricing
+Clearscope,Enterprise,,USD,custom,,,custom credits,no printed price,https://www.clearscope.io/pricing
+Outrank,Organic Growth,99,USD,monthly ($999 a year),,,30 articles a month published on auto-pilot; backlinks,only plan; no prompt tracking printed,https://www.outrank.so/pricing
+RankNightly (ranknightly.com),7-day Launch Sprint,1,USD,"one-time, 7 days",,,3 shipped updates; 4-engine AI scan,one-click cancel printed; not a monthly plan,https://ranknightly.com/.well-known/ranknightly-plans.json
+RankNightly (ranknightly.com),Launch,199,USD,monthly ($159 a month billed yearly),,,12 shipped updates a month; 1 site; monthly 4-engine AI scan,publishes pages; no prompt count printed,https://ranknightly.com/.well-known/ranknightly-plans.json
+RankNightly (ranknightly.com),Growth,399,USD,monthly ($319 a month billed yearly),,,32 shipped updates a month; 1 site; weekly AI tracking,publishes pages; no prompt count printed,https://ranknightly.com/.well-known/ranknightly-plans.json
+RankNightly (ranknightly.com),Agency,899,USD,monthly ($719 a month billed yearly),,,60 shipped updates a month; 5 sites; weekly AI scans,publishes pages; no prompt count printed,https://ranknightly.com/.well-known/ranknightly-plans.json
+AthenaHQ,Essential,0,USD,free,,,300 credits ($25 free credit); 5 engines; unlimited users,free tier,https://athenahq.ai/plans
+AthenaHQ,Starter,295,USD,monthly toggle ($295 shown; annual toggle is 17% off),unlimited,prompts,"3,600 credits a month (1 credit = 1 AI response); 11 models","unlimited prompts printed, so no per-prompt unit",https://athenahq.ai/plans
+AthenaHQ,Enterprise,,USD,custom,,,custom credits,no printed price,https://athenahq.ai/plans
+Rankscale,Pro,99,USD,monthly ($84.15 billed yearly),unlimited,prompts,"4,800 AI answers a month = 1,200 credits; 17+ engines",Black Friday 50% off first 2 months printed; list price recorded,https://rankscale.ai/pricing
+Rankscale,Pro+,229,USD,monthly ($194.65 billed yearly),unlimited,prompts,"12,000 AI answers a month = 3,000 credits; REST API",Black Friday 50% off first 2 months printed; list price recorded,https://rankscale.ai/pricing
+Rankscale,Growth,385,USD,monthly ($327.25 billed yearly),unlimited,prompts,"22,000 AI answers a month = 5,500 credits",Black Friday 50% off first 2 months printed; list price recorded,https://rankscale.ai/pricing
+Writesonic,Starter,79,USD,a month billed annually,50,prompts,150 answers tracked daily; 15 AI articles a month; 1 user,monthly-billing price not captured,https://writesonic.com/pricing
+Writesonic,Basic,199,USD,a month billed annually,100,prompts,300 answers tracked daily; 25 AI articles a month; 2 users,monthly-billing price not captured,https://writesonic.com/pricing
+Writesonic,Growth,399,USD,a month billed annually,200,prompts,600 answers tracked daily; 50 AI articles a month; 3 users,monthly-billing price not captured,https://writesonic.com/pricing
+Writesonic,Enterprise,,USD,custom,,,all 10 AI platforms; custom,no printed price,https://writesonic.com/pricing

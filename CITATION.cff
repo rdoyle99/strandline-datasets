@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these datasets, cite Strandline Research and link the corresponding study URL on https://strandlineresearch.com."
+title: "Strandline Research: Open Study & Benchmark Datasets"
+type: dataset
+authors:
+  - name: "Strandline Research"
+    website: "https://strandlineresearch.com"
+date-released: "2026-12-17"
+url: "https://strandlineresearch.com/data"
+repository-code: "https://github.com/rdoyle99/strandline-datasets"
+license: CC-BY-4.0

@@ -1,0 +1,6 @@
+engine,answers,citations_per_answer,answers_citing_reddit,reddit_pct,answers_with_no_citation
+Google AI Overviews,18,7.2,14,77.8,0
+Claude,20,14.7,0,0.0,0
+Gemini,20,7.5,12,60.0,5
+ChatGPT,19,13.2,9,47.4,0
+Perplexity,20,10.0,1,5.0,0

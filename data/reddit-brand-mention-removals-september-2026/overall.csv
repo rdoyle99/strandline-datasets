@@ -1,0 +1,2 @@
+comments,subreddits,brands,first_posting_day,last_posting_day,removed_at_same_day_check,passed_same_day_check,removed_later,removed_within_week,still_up_after_week,passed_same_day_check_pct,still_up_after_week_pct,removed_within_week_pct,removed_later_pct_of_passed,still_up_confirmed_night_6,failed_same_day_then_reappeared
+11270,3143,82,2026-07-16,2026-09-22,3028,8242,3247,6275,4995,73.1,44.3,55.7,39.4,4981,72

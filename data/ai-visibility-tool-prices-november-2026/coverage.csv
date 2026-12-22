@@ -1,0 +1,14 @@
+vendor,paid_plan_price_printed,lowest_paid_plan,free_tier,prompt_count_printed,what_the_page_says_it_delivers,page_evidence,page_read
+Peec AI,yes,$95 a month (Starter),no,yes,reports and recommends,"Actions: ""Know what to improve, and why""; no page output printed",https://peec.ai/pricing
+Otterly.AI,yes,EUR 29 a month (Lite),no,yes,reports and recommends,3 to unlimited recommendations a week; AI Search Optimization lists what to change,https://otterly.ai/pricing
+Scrunch,yes,$250 a month (Core),no,no,writes or optimizes content,Core prints 10 pages generated a month,https://scrunch.com/pricing/
+Profound,no printed price,,no,no,writes or optimizes content,FAQ: helps teams write content and build workflows with Agents,https://www.tryprofound.com/pricing
+Search Atlas,yes,$99 a month (Starter),no,no,publishes pages,"Starter lists ""Connect and publish to any CMS""",https://searchatlas.com/pricing/
+Surfer,yes,$49 a month (Discovery),no,yes,writes or optimizes content,writing assistant and documents; no publishing printed,https://surfer.ai/pricing/
+Frase,yes,$49 a month (Starter),no,yes,publishes pages,"""The agent publishes on its own when you let it""",https://www.frase.io/pricing
+Clearscope,yes,$129 a month (Essentials),no,yes,writes or optimizes content,20 monthly Drafts; recommendations,https://www.clearscope.io/pricing
+Outrank,yes,$99 a month (Organic Growth),no,no,publishes pages,"30 articles a month ""generated and published on auto-pilot""",https://www.outrank.so/pricing
+RankNightly (ranknightly.com),yes,$199 a month (Launch),no,no,publishes pages,llms.txt: ships fact-checked pages; plans file counts shipped updates,https://ranknightly.com/.well-known/ranknightly-plans.json
+AthenaHQ,yes,$295 a month (Starter),yes,no,writes or optimizes content,content optimization agent and on-page and off-page actions,https://athenahq.ai/plans
+Rankscale,yes,$99 a month (Pro),no,no,reports and recommends,Rankscale Scout: what to change to appear in more AI answers,https://rankscale.ai/pricing
+Writesonic,yes,$79 a month (Starter),no,yes,writes or optimizes content,15 to 50 AI articles a month,https://writesonic.com/pricing

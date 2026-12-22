@@ -1,0 +1,4 @@
+sample,sites,robots_txt,robots_txt_pct,names_ai_crawler,names_ai_crawler_pct,blocks_ai_crawler,blocks_ai_crawler_pct,blocks_from_cloudflare_managed,blocks_from_cloudflare_managed_pct_of_blocks,cloudflare_managed,cloudflare_managed_pct,content_signal,content_signal_pct,content_usage,disallow_training,wildcard_blocks_all,wildcard_blocks_all_pct
+New .com sites,4472,2929,65.5,244,5.5,81,1.8,12,14.8,12,0.3,33,0.7,0,0,122,2.7
+Tranco top 100k,1076,876,81.4,163,15.1,109,10.1,4,3.7,4,0.4,16,1.5,1,0,18,1.7
+"Tranco top 100k, .com only",508,425,83.7,85,16.7,52,10.2,1,1.9,1,0.2,9,1.8,0,0,9,1.8

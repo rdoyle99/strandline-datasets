@@ -1,0 +1,5 @@
+engine,answers,sourced_answers,answers_linking_any_platform,any_platform_pct,reddit_pct,youtube_pct,linkedin_pct,medium_pct,x_pct
+Perplexity,24343,24342,13951,57.3,47.0,17.8,9.0,3.2,0.2
+Gemini,21526,19738,7026,35.6,24.0,12.3,0.2,7.8,0.0
+ChatGPT,9118,6050,1699,28.1,27.2,0.2,0.8,0.0,0.0
+Claude,2379,1724,25,1.5,0.0,0.1,0.8,0.5,0.1

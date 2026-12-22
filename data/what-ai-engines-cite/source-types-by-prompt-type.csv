@@ -1,0 +1,31 @@
+prompt_type,source_type,citations,pct_of_prompt_type
+Discovery,Own site,18,0.2
+Discovery,Reddit,139,1.3
+Discovery,YouTube,98,0.9
+Discovery,LinkedIn,88,0.8
+Discovery,Wikipedia,6,0.1
+Discovery,Medium,7,0.1
+Discovery,Review and directory sites,380,3.4
+Discovery,News and business media,75,0.7
+Discovery,Listicle-style pages,3629,32.7
+Discovery,All other pages,6649,60.0
+Competitor alternatives,Own site,1,0.0
+Competitor alternatives,Reddit,261,4.0
+Competitor alternatives,YouTube,35,0.5
+Competitor alternatives,LinkedIn,25,0.4
+Competitor alternatives,Wikipedia,2,0.0
+Competitor alternatives,Medium,3,0.0
+Competitor alternatives,Review and directory sites,463,7.1
+Competitor alternatives,News and business media,21,0.3
+Competitor alternatives,Listicle-style pages,4310,66.5
+Competitor alternatives,All other pages,1360,21.0
+Problem,Own site,5,0.1
+Problem,Reddit,127,2.8
+Problem,YouTube,78,1.7
+Problem,LinkedIn,85,1.9
+Problem,Wikipedia,1,0.0
+Problem,Medium,18,0.4
+Problem,Review and directory sites,8,0.2
+Problem,News and business media,59,1.3
+Problem,Listicle-style pages,359,7.9
+Problem,All other pages,3831,83.8

@@ -1,0 +1,10 @@
+comparison,measure,min_impressions_per_class,sites_compared,sites_favoring_first_class,sites_favoring_keyword,median_gap
+Long conversational against keyword,Average position,30,17,13,4,14.9
+Long conversational against keyword,Average position,50,16,13,3,15.1
+Long conversational against keyword,Average position,100,15,12,3,14.9
+Question against keyword,Average position,30,20,8,12,-6.1
+Question against keyword,Average position,50,19,8,11,-2.9
+Question against keyword,Average position,100,17,7,10,-2.9
+Long conversational against keyword,Desktop share of impressions,30,17,15,2,10.1
+Long conversational against keyword,Desktop share of impressions,50,16,14,2,10.9
+Long conversational against keyword,Desktop share of impressions,100,15,13,2,10.1

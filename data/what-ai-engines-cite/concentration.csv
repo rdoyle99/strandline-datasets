@@ -1,0 +1,6 @@
+scope,citations,distinct_domains,top10_citations,top10_pct,top1pct_domains,top1pct_citations,top1pct_pct,domains_for_half_of_citations,domains_cited_once,domains_cited_once_pct
+All engines,22141,3193,3283,14.8,32,6906,31.2,89,1849,57.9
+ChatGPT,1579,343,571,36.2,4,335,21.2,20,203,59.2
+Claude,4331,972,899,20.8,10,899,20.8,48,589,60.6
+Gemini,6005,1749,767,12.8,18,1152,19.2,107,1129,64.6
+Perplexity,10226,1345,1947,19.0,14,2420,23.7,60,815,60.6

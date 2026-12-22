@@ -1,0 +1,9 @@
+segment,engine,answers,citations,citations_per_answer,median_citations_per_answer,answers_with_no_citation,no_citation_pct
+Daily-scan project,ChatGPT,420,1262,3.0,4.0,141,33.6
+Daily-scan project,Claude,390,3373,8.6,9.0,4,1.0
+Daily-scan project,Gemini,406,4766,11.7,10.0,45,11.1
+Daily-scan project,Perplexity,430,8240,19.2,20.0,0,0.0
+Single-scan projects,ChatGPT,110,317,2.9,3.0,38,34.5
+Single-scan projects,Claude,110,958,8.7,9.0,3,2.7
+Single-scan projects,Gemini,110,1239,11.3,9.0,8,7.3
+Single-scan projects,Perplexity,110,1986,18.1,20.0,0,0.0

@@ -1,0 +1,11 @@
+source_type,citations,pct,chatgpt_citations,chatgpt_pct,claude_citations,claude_pct,gemini_citations,gemini_pct,perplexity_citations,perplexity_pct
+Own site,24,0.1,8,0.5,4,0.1,6,0.1,6,0.1
+Reddit,527,2.4,23,1.5,0,0.0,61,1.0,443,4.3
+YouTube,211,1.0,0,0.0,0,0.0,28,0.5,183,1.8
+LinkedIn,198,0.9,10,0.6,2,0.0,6,0.1,180,1.8
+Wikipedia,9,0.0,2,0.1,1,0.0,5,0.1,1,0.0
+Medium,28,0.1,0,0.0,4,0.1,17,0.3,7,0.1
+Review and directory sites,851,3.8,151,9.6,133,3.1,210,3.5,357,3.5
+News and business media,155,0.7,7,0.4,60,1.4,43,0.7,45,0.4
+Listicle-style pages,8298,37.5,626,39.6,2068,47.7,1778,29.6,3826,37.4
+All other pages,11840,53.5,752,47.6,2059,47.5,3851,64.1,5178,50.6

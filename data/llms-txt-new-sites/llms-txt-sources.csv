@@ -1,0 +1,13 @@
+sample,source,llms_txt_files,files,share_pct
+New .com sites,"Shopify default ""Agent Instructions"" file",782,203,26.0
+New .com sites,GoDaddy Website Builder default file,782,199,25.4
+New .com sites,Wix default file (AI agent and MCP access),782,87,11.1
+New .com sites,"Other site builders (Hostinger, Base44)",782,44,5.6
+New .com sites,"WordPress SEO plugin (Rank Math, Yoast, AIOSEO)",782,12,1.5
+New .com sites,Other or not attributable,782,237,30.3
+Tranco top 100k,"Shopify default ""Agent Instructions"" file",135,13,9.6
+Tranco top 100k,GoDaddy Website Builder default file,135,0,0.0
+Tranco top 100k,Wix default file (AI agent and MCP access),135,1,0.7
+Tranco top 100k,"Other site builders (Hostinger, Base44)",135,0,0.0
+Tranco top 100k,"WordPress SEO plugin (Rank Math, Yoast, AIOSEO)",135,31,23.0
+Tranco top 100k,Other or not attributable,135,90,66.7

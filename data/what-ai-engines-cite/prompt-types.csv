@@ -1,0 +1,4 @@
+prompt_type,prompts,prompts_per_project_min,prompts_per_project_max,answers,citations
+Discovery,60,5,5,1043,11089
+Competitor alternatives,36,3,3,626,6481
+Problem,24,2,2,417,4571

@@ -1,0 +1,9 @@
+subreddit,comments,brands,removed,removal_rate_pct,interval_low_pct,interval_high_pct,removed_by_first_check,median_hours_to_removal
+r/honeymoonplanning,48,3,20,41.7,28.8,55.7,8,57.5
+r/Nootropics,75,10,34,45.3,34.6,56.6,10,54.2
+r/AI_Agents,116,13,54,46.6,37.7,55.6,16,45.6
+r/Supplements,114,12,59,51.8,42.7,60.7,35,13.4
+r/AskReddit,42,21,23,54.8,39.9,68.8,16,14.0
+r/BrainFog,43,6,24,55.8,41.1,69.6,8,45.7
+r/Mounjaro,32,4,19,59.4,42.3,74.5,9,45.5
+r/decaf,55,7,35,63.6,50.4,75.1,15,45.5

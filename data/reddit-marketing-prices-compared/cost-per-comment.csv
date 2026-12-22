@@ -1,0 +1,5 @@
+service,model,cost_per_reddit_comment_usd,how_derived,minimum_term,source
+Mention.Broker,network of outside Reddit users,3.00,"$89.99/mo Pro plan for 30 mentions; plans range from $2.50 to $3.50 a mention",none stated,https://mention.broker/
+ReplyAgent,its account pool or you,4.00,"$4 a comment posting price; separate $79/mo AI plan",none stated,https://replyagent.ai/pricing
+Bazzly,its warmed accounts or you,11.71,"$199/mo for 170 credits; a warmed-account comment costs 10 credits so 17 comments; top-up $10 a comment",none stated,https://bazzly.ai/pricing
+ReddiReach,a brand profile and community accounts it manages,66.67,"$2,000/mo for 30 contributions",3 months,https://reddireach.com/pricing

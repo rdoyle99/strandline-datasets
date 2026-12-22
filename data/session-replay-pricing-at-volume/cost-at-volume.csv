@@ -1,0 +1,50 @@
+sessions_per_month,vendor,cheapest_plan,monthly_price,currency,billing,recording_retention_days,pricing_page
+1000,Microsoft Clarity,Free,0,USD,free,30,https://learn.microsoft.com/en-us/clarity/faq
+1000,FullStory,Free,0,USD,free,365,https://www.fullstory.com/pricing/
+1000,Amplitude,Free,0,USD,free,30,https://amplitude.com/pricing
+1000,PostHog,Free,0,USD,free,30,https://posthog.com/pricing
+1000,Lucky Orange,Build,32,USD,annual,60,https://www.luckyorange.com/pricing
+1000,Mouseflow,Essential,25,"EUR (in page markup, no symbol shown)",annual,90,https://mouseflow.com/pricing/
+1000,LogRocket,Free,0,USD,free,,https://logrocket.com/pricing
+1000,OpenReplay,Free,0,USD,free,7,https://openreplay.com/pricing.html
+1000,UserProof,Pro,29,USD,monthly,90,https://getuserproof.com/pricing
+5000,Microsoft Clarity,Free,0,USD,free,30,https://learn.microsoft.com/en-us/clarity/faq
+5000,FullStory,Free,0,USD,free,365,https://www.fullstory.com/pricing/
+5000,Amplitude,Free,0,USD,free,30,https://amplitude.com/pricing
+5000,PostHog,Free,0,USD,free,30,https://posthog.com/pricing
+5000,Lucky Orange,Grow,72,USD,annual,60,https://www.luckyorange.com/pricing
+5000,Mouseflow,Essential,25,"EUR (in page markup, no symbol shown)",annual,90,https://mouseflow.com/pricing/
+5000,LogRocket,Core,83,USD,annual,,https://logrocket.com/pricing
+5000,OpenReplay,Serverless,29.75,USD,usage,30,https://openreplay.com/pricing.html
+5000,UserProof,Pro,29,USD,monthly,90,https://getuserproof.com/pricing
+10000,Microsoft Clarity,Free,0,USD,free,30,https://learn.microsoft.com/en-us/clarity/faq
+10000,FullStory,Free,0,USD,free,365,https://www.fullstory.com/pricing/
+10000,Amplitude,Free,0,USD,free,30,https://amplitude.com/pricing
+10000,PostHog,Pay as you go,25,USD,usage,90,https://posthog.com/pricing
+10000,Lucky Orange,Grow,72,USD,annual,60,https://www.luckyorange.com/pricing
+10000,Mouseflow,Advanced,109,"EUR (in page markup, no symbol shown)",annual,180,https://mouseflow.com/pricing/
+10000,LogRocket,Core,83,USD,annual,,https://logrocket.com/pricing
+10000,OpenReplay,Serverless,59.5,USD,usage,30,https://openreplay.com/pricing.html
+10000,UserProof,Pro,29,USD,monthly,90,https://getuserproof.com/pricing
+25000,Microsoft Clarity,Free,0,USD,free,30,https://learn.microsoft.com/en-us/clarity/faq
+25000,FullStory,Free,0,USD,free,365,https://www.fullstory.com/pricing/
+25000,PostHog,Pay as you go,85,USD,usage,90,https://posthog.com/pricing
+25000,Lucky Orange,Expand,199,USD,annual,60,https://www.luckyorange.com/pricing
+25000,Mouseflow,Advanced,109,"EUR (in page markup, no symbol shown)",annual,180,https://mouseflow.com/pricing/
+25000,LogRocket,Core,176,USD,annual,,https://logrocket.com/pricing
+25000,OpenReplay,Serverless,148.75,USD,usage,30,https://openreplay.com/pricing.html
+25000,UserProof,Pro,29,USD,monthly,90,https://getuserproof.com/pricing
+50000,Microsoft Clarity,Free,0,USD,free,30,https://learn.microsoft.com/en-us/clarity/faq
+50000,PostHog,Pay as you go,172.5,USD,usage,90,https://posthog.com/pricing
+50000,Lucky Orange,Expand,199,USD,annual,60,https://www.luckyorange.com/pricing
+50000,Mouseflow,Premium,319,"EUR (in page markup, no symbol shown)",annual,365,https://mouseflow.com/pricing/
+50000,LogRocket,Core,333,USD,annual,,https://logrocket.com/pricing
+50000,OpenReplay,Serverless,297.5,USD,usage,30,https://openreplay.com/pricing.html
+50000,UserProof,Pro,29,USD,monthly,90,https://getuserproof.com/pricing
+100000,Microsoft Clarity,Free,0,USD,free,30,https://learn.microsoft.com/en-us/clarity/faq
+100000,PostHog,Pay as you go,272.5,USD,usage,90,https://posthog.com/pricing
+100000,Lucky Orange,Scale,839,USD,annual,60,https://www.luckyorange.com/pricing
+100000,Mouseflow,Premium,319,"EUR (in page markup, no symbol shown)",annual,365,https://mouseflow.com/pricing/
+100000,LogRocket,Pro,717,USD,annual,,https://logrocket.com/pricing
+100000,OpenReplay,Serverless,595,USD,usage,30,https://openreplay.com/pricing.html
+100000,UserProof,Scale,99,USD,monthly,90,https://getuserproof.com/pricing

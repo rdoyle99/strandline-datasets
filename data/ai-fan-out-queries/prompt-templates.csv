@@ -1,0 +1,4 @@
+template,queries,impressions,clicks,avg_position
+"answer the following user question naturally and concisely. if relevant, include specific tools/companies and explain why. question: [question]",6,30,0,2.0
+context: location: [country] (not for language). do not include location references in your response. question: [question],7,41,0,7.0
+Other queries containing a prompt phrase,1,1,0,1.0

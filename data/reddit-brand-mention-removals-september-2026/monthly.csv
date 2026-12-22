@@ -1,0 +1,4 @@
+posting_month,comments,subreddits,brands,removed_at_same-day_check_pct,passed_same-day_check,of_those_passing_removed_later_pct,removed_later_pct,removed_within_a_week_pct,still_up_after_a_week_pct
+July (16 to 31),3402,1297,68,16.8,2830,42.1,35.0,51.9,48.1
+August,5329,1927,65,22.6,4127,29.8,23.1,45.6,54.4
+September (1 to 22),2539,1344,60,49.4,1285,64.2,32.5,81.9,18.1

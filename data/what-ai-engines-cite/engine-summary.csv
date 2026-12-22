@@ -1,0 +1,5 @@
+engine,model,requests,failed_requests,answers,citations,citations_per_answer,median_citations_per_answer,max_citations_per_answer,answers_with_no_citation,no_citation_pct,citations_per_citing_answer,distinct_domains,distinct_urls,citations_per_answer_vs_chatgpt,first_answer_date_et,last_answer_date_et
+Perplexity,perplexity-sonar,540,0,540,10226,18.9,20.0,20,0,0.0,18.9,1345,2363,6.4,2026-07-27,2026-09-09
+Gemini,gemini-2.5-flash,538,22,516,6005,11.6,10.0,45,53,10.3,13.0,1749,2958,3.9,2026-07-27,2026-09-09
+Claude,claude-sonnet-5,512,12,500,4331,8.7,9.0,16,7,1.4,8.8,972,1498,2.9,2026-07-29,2026-09-09
+ChatGPT,chat-latest,540,10,530,1579,3.0,4.0,9,179,33.8,4.5,343,658,1.0,2026-07-27,2026-09-09

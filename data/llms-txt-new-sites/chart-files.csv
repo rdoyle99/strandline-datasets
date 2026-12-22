@@ -1,0 +1,11 @@
+label,share_pct
+llms.txt: established sites,12.5
+llms.txt: new sites,17.5
+"llms.txt, excluding platform defaults: established sites",11.2
+"llms.txt, excluding platform defaults: new sites",5.6
+llms-full.txt: established sites,2.6
+llms-full.txt: new sites,5.2
+Markdown copy of the home page: established sites,0.7
+Markdown copy of the home page: new sites,0.5
+api-catalog: established sites,0.3
+api-catalog: new sites,0.2

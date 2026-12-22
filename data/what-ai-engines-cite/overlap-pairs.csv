@@ -1,0 +1,7 @@
+engine_a,engine_b,urls_cited_by_either,urls_cited_by_both,url_both_pct,domains_cited_by_either,domains_cited_by_both,domain_both_pct
+ChatGPT,Claude,5426,69,1.3,4987,138,2.8
+ChatGPT,Gemini,6860,65,0.9,6246,144,2.3
+ChatGPT,Perplexity,10371,111,1.1,9214,277,3.0
+Claude,Gemini,9172,442,4.8,8338,647,7.8
+Claude,Perplexity,11958,1213,10.1,10627,1459,13.7
+Gemini,Perplexity,13467,1134,8.4,11916,1435,12.0

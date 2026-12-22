@@ -1,0 +1,7 @@
+query_type,distinct_queries,query_page_pairs,impressions,share_of_visible_impressions_pct,clicks,avg_position
+Conversational query: 9 or more words or a question mark,145,173,669,21.0,0,6.9
+"Conversational, of which: a pasted AI instruction (""answer the following user question..."")",6,7,31,1.0,0,2.1
+"Keyword query: 8 words or fewer, no question mark",362,395,2512,79.0,0,51.0
+"Keyword, of which: 1 to 3 words",101,115,722,22.7,0,45.1
+"Keyword, of which: 4 to 8 words",261,280,1790,56.3,0,53.4
+All visible queries on the new pages,507,568,3181,100.0,0,41.7

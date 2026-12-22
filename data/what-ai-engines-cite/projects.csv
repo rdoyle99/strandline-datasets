@@ -1,0 +1,13 @@
+project,schedule,runs,prompts,answers,failed_requests,citations,citations_pct
+P01,Daily scan,43,10,1646,44,17641,79.7
+P02,Single scan,1,10,40,0,424,1.9
+P03,Single scan,1,10,40,0,445,2.0
+P04,Single scan,1,10,40,0,382,1.7
+P05,Single scan,1,10,40,0,352,1.6
+P06,Single scan,1,10,40,0,411,1.9
+P07,Single scan,1,10,40,0,526,2.4
+P08,Single scan,1,10,40,0,363,1.6
+P09,Single scan,1,10,40,0,375,1.7
+P10,Single scan,1,10,40,0,406,1.8
+P11,Single scan,1,10,40,0,409,1.8
+P12,Single scan,1,10,40,0,407,1.8

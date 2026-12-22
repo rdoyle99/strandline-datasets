@@ -1,0 +1,23 @@
+sample,platform,sites,platform_sites,platform_share_pct,platform_sites_with_llms_txt,llms_txt_pct_of_platform_sites,platform_sites_with_llms_full_txt,robots_txt_names_ai_crawler,robots_txt_blocks_ai_crawler
+New .com sites,GoDaddy Website Builder,4472,215,4.8,199,92.6,0,1,0
+New .com sites,WordPress,4472,602,13.5,36,6.0,2,30,18
+New .com sites,Shopify,4472,231,5.2,205,88.7,204,2,1
+New .com sites,Wix,4472,125,2.8,85,68.0,0,0,0
+New .com sites,Squarespace,4472,65,1.5,1,1.5,0,65,1
+New .com sites,Hostinger Website Builder,4472,55,1.2,21,38.2,0,0,0
+New .com sites,Webflow,4472,8,0.2,3,37.5,0,1,0
+New .com sites,Framer,4472,11,0.2,0,0.0,0,0,0
+New .com sites,Next.js,4472,452,10.1,39,8.6,4,27,5
+New .com sites,Lovable,4472,55,1.2,0,0.0,0,0,0
+New .com sites,Base44,4472,66,1.5,25,37.9,0,2,0
+Tranco top 100k,GoDaddy Website Builder,1076,1,0.1,0,0.0,0,0,0
+Tranco top 100k,WordPress,1076,197,18.3,45,22.8,3,27,19
+Tranco top 100k,Shopify,1076,16,1.5,15,93.8,14,1,0
+Tranco top 100k,Wix,1076,1,0.1,1,100.0,0,0,0
+Tranco top 100k,Squarespace,1076,1,0.1,0,0.0,0,1,0
+Tranco top 100k,Hostinger Website Builder,1076,1,0.1,0,0.0,0,0,0
+Tranco top 100k,Webflow,1076,20,1.9,7,35.0,0,7,3
+Tranco top 100k,Framer,1076,3,0.3,1,33.3,0,0,0
+Tranco top 100k,Next.js,1076,94,8.7,23,24.5,6,21,10
+Tranco top 100k,Lovable,1076,0,0.0,0,0.0,0,0,0
+Tranco top 100k,Base44,1076,1,0.1,1,100.0,0,0,0

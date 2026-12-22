@@ -1,0 +1,35 @@
+vendor,plan,currency,monthly_price,billing,included,unit,recording_retention_days,share_of_sessions_recorded,note,status,pricing_page
+PostHog,Free,USD,0,free,5000,recordings,30,,,verified,https://posthog.com/pricing
+PostHog,Pay as you go,USD,0,usage,5000,recordings,90,,,verified,https://posthog.com/pricing
+Hotjar (Contentsquare),Free,USD,0,free,200000,sessions,30,0.05,"replay captures 5% of sessions, max. 10k",verified,https://contentsquare.com/pricing/
+Hotjar (Contentsquare),Growth,USD,39,starting_at,7000,sessions,60,0.15,"from $39 a month at the slider's first step (7k monthly sessions); $49 shown struck through; replay captures 15% of sessions, min. 20k; prices above 7k are set by a slider the page renders client-side; Pro and Enterprise (custom prices) capture up to 100% of sessions",verified,https://contentsquare.com/pricing/
+Microsoft Clarity,Free,USD,0,free,,sessions,30,,no traffic limits stated,verified,https://learn.microsoft.com/en-us/clarity/faq
+FullStory,Free,USD,0,free,30000,sessions,365,,"12 months of data retention, up to 10 users; paid plans are quote-only",verified,https://www.fullstory.com/pricing/
+LogRocket,Free,USD,0,free,1000,sessions,,,free forever; the FAQ still mentions a 14-day free trial (read 2026-11-17),verified,https://logrocket.com/pricing
+LogRocket,Core,USD,83,annual,10000,sessions,,,"$83 a month at 10,000 sessions on annual billing (page last updated November 12, 2026)",verified,https://logrocket.com/pricing
+LogRocket,Core,USD,176,annual,25000,sessions,,,"$176 a month at 25,000 sessions on annual billing",verified,https://logrocket.com/pricing
+LogRocket,Core,USD,333,annual,50000,sessions,,,"$333 a month at 50,000 sessions on annual billing",verified,https://logrocket.com/pricing
+LogRocket,Pro,USD,717,annual,100000,sessions,,,"from 100,000 sessions only Pro is listed; $717 a month on annual billing",verified,https://logrocket.com/pricing
+Amplitude,Free,USD,0,free,10000,replays,30,,,verified,https://amplitude.com/pricing
+Amplitude,Plus,USD,0,starting_at,10000,replays,30,,"Starts at $0, billed on events past the first 2M a month",verified,https://amplitude.com/pricing
+Amplitude,Growth,USD,,custom,20000,replays,30,,,verified,https://amplitude.com/pricing
+OpenReplay,Open-Source,USD,0,free,,sessions,,,self-hosted on your own infrastructure,verified,https://openreplay.com/pricing.html
+OpenReplay,Dedicated,USD,199,starting_at,,sessions,,,"managed instance billed hourly ($0.276/hr), no limits on recordings",verified,https://openreplay.com/pricing.html
+OpenReplay,Free,USD,0,free,1000,sessions,7,,"hosted (Serverless tab, read in a browser 2026-11-17); 2 users, 1 project",verified,https://openreplay.com/pricing.html
+OpenReplay,Serverless,USD,5.95,usage,1000,sessions,30,,"$5.95 per 1,000 sessions a month (Serverless tab, read in a browser 2026-11-17); totals are our arithmetic",verified,https://openreplay.com/pricing.html
+Mouseflow,Free,EUR,0,free,500,sessions,30,,,verified,https://mouseflow.com/pricing/
+Mouseflow,Essential,EUR,25,annual,5000,sessions,90,,"billed annually (EUR 39 billed monthly); the page text shows no currency symbol, its Offer markup lists EUR (read 2026-10-25)",verified,https://mouseflow.com/pricing/
+Mouseflow,Advanced,EUR,109,annual,25000,sessions,180,,"billed annually (EUR 149 billed monthly); the page text shows no currency symbol, its Offer markup lists EUR (read 2026-10-25)",verified,https://mouseflow.com/pricing/
+Mouseflow,Premium,EUR,319,annual,100000,sessions,365,,"billed annually (EUR 399 billed monthly); the page text shows no currency symbol, its Offer markup lists EUR (read 2026-10-25)",verified,https://mouseflow.com/pricing/
+Lucky Orange,Build,USD,32,annual,3500,sessions,60,,"$39 billed monthly; 7-day trial, no free plan",verified,https://www.luckyorange.com/pricing
+Lucky Orange,Grow,USD,72,annual,10000,sessions,60,,,verified,https://www.luckyorange.com/pricing
+Lucky Orange,Expand,USD,199,annual,50000,sessions,60,,$249 billed monthly,verified,https://www.luckyorange.com/pricing
+Lucky Orange,Scale,USD,839,annual,300000,sessions,60,,"$1,049 billed monthly",verified,https://www.luckyorange.com/pricing
+Sentry,Developer,USD,0,free,50,replays,30,,"one user; new users get 5,000 replays a month for their first 3 months",verified,https://sentry.io/pricing/
+Sentry,Team,USD,26,annual,50,replays,90,,more replays printed only as 'From $0.0037500 / replay'; $29 billed monthly (read 2026-12-08),verified,https://sentry.io/pricing/
+Harvv,Agency Free,USD,0,free,50000,events,30,,"events, not sessions (the page says a typical visit is 15 to 25 events); 1 site; replaced Free (read 2026-12-08)",verified,https://harvv.com/pricing
+Harvv,Agency,USD,49,monthly,1000000,events,30,,"per client site; events, not sessions; replaced Founder ($19, 250,000 events) (read 2026-12-08)",verified,https://harvv.com/pricing
+UserProof,Starter Scan,USD,0,lifetime,1000,recorded visits,7,,"one-time pool of up to 1,000 starter visits on 1 site (pricing FAQ: lifetime starter visits), not a monthly allowance; replaced the 5,000-a-month Free plan (read 2026-12-08)",excluded: one-time pool,https://getuserproof.com/pricing
+UserProof,Pro,USD,29,monthly,50000,recorded visits,90,,,code,https://getuserproof.com/pricing
+UserProof,Scale,USD,99,monthly,250000,recorded visits,90,,,code,https://getuserproof.com/pricing
+UserProof,Agency,USD,199,monthly,1000000,recorded visits,90,,unlimited sites; 7-day $0 trial (read 2026-12-08),code,https://getuserproof.com/pricing

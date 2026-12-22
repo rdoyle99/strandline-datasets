@@ -1,0 +1,37 @@
+segment,engine,prompt_type,answers,answers_with_no_citation,no_citation_pct
+All projects,ChatGPT,Competitor alternatives,159,12,7.5
+All projects,ChatGPT,Discovery,265,65,24.5
+All projects,ChatGPT,Problem,106,102,96.2
+All projects,Claude,Competitor alternatives,150,0,0.0
+All projects,Claude,Discovery,250,0,0.0
+All projects,Claude,Problem,100,7,7.0
+All projects,Gemini,Competitor alternatives,155,15,9.7
+All projects,Gemini,Discovery,258,27,10.5
+All projects,Gemini,Problem,103,11,10.7
+All projects,Perplexity,Competitor alternatives,162,0,0.0
+All projects,Perplexity,Discovery,270,0,0.0
+All projects,Perplexity,Problem,108,0,0.0
+Daily-scan project,ChatGPT,Competitor alternatives,126,8,6.3
+Daily-scan project,ChatGPT,Discovery,210,49,23.3
+Daily-scan project,ChatGPT,Problem,84,84,100.0
+Daily-scan project,Claude,Competitor alternatives,117,0,0.0
+Daily-scan project,Claude,Discovery,195,0,0.0
+Daily-scan project,Claude,Problem,78,4,5.1
+Daily-scan project,Gemini,Competitor alternatives,122,12,9.8
+Daily-scan project,Gemini,Discovery,203,23,11.3
+Daily-scan project,Gemini,Problem,81,10,12.3
+Daily-scan project,Perplexity,Competitor alternatives,129,0,0.0
+Daily-scan project,Perplexity,Discovery,215,0,0.0
+Daily-scan project,Perplexity,Problem,86,0,0.0
+Single-scan projects,ChatGPT,Competitor alternatives,33,4,12.1
+Single-scan projects,ChatGPT,Discovery,55,16,29.1
+Single-scan projects,ChatGPT,Problem,22,18,81.8
+Single-scan projects,Claude,Competitor alternatives,33,0,0.0
+Single-scan projects,Claude,Discovery,55,0,0.0
+Single-scan projects,Claude,Problem,22,3,13.6
+Single-scan projects,Gemini,Competitor alternatives,33,3,9.1
+Single-scan projects,Gemini,Discovery,55,4,7.3
+Single-scan projects,Gemini,Problem,22,1,4.5
+Single-scan projects,Perplexity,Competitor alternatives,33,0,0.0
+Single-scan projects,Perplexity,Discovery,55,0,0.0
+Single-scan projects,Perplexity,Problem,22,0,0.0

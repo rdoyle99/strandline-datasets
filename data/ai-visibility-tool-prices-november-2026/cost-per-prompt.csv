@@ -1,0 +1,19 @@
+vendor,plan,price_per_month,currency,prompts_printed,count_unit,cost_per_prompt_per_month
+Peec AI,Starter,95,USD,50,prompts,1.9
+Peec AI,Pro,245,USD,150,prompts,1.63
+Peec AI,Advanced,495,USD,350,prompts,1.41
+Otterly.AI,Lite,29,EUR,16,prompts,1.81
+Otterly.AI,Standard,189,EUR,120,prompts,1.57
+Otterly.AI,Premium,489,EUR,403,prompts,1.21
+Surfer,AI Search Analytics,95,USD,50,prompts,1.9
+Surfer,Standard,119,USD,25,prompts,4.76
+Surfer,Pro,219,USD,50,prompts,4.38
+Surfer,Peace of Mind,359,USD,100,prompts,3.59
+Frase,Starter,49,USD,20,prompts,2.45
+Frase,Professional,129,USD,50,prompts,2.58
+Frase,Scale,299,USD,75,prompts,3.99
+Clearscope,Essentials,129,USD,50,tracked queries,2.58
+Clearscope,Business,399,USD,300,tracked queries,1.33
+Writesonic,Starter,79,USD,50,prompts,1.58
+Writesonic,Basic,199,USD,100,prompts,1.99
+Writesonic,Growth,399,USD,200,prompts,2.0

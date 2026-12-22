@@ -1,0 +1,25 @@
+prompt_type,engine,prompts,answers,answers_naming_company,answers_citing_company_site
+Generic buyer prompts (the daily tracker set),ChatGPT,10,10,2,2
+Generic buyer prompts (the daily tracker set),Perplexity,10,10,0,0
+Generic buyer prompts (the daily tracker set),Gemini,10,10,0,0
+Generic buyer prompts (the daily tracker set),Claude,10,10,0,1
+"Category prompts (""best ... agencies"")",ChatGPT,2,2,0,0
+"Category prompts (""best ... agencies"")",Perplexity,2,2,0,0
+"Category prompts (""best ... agencies"")",Gemini,2,2,0,0
+"Category prompts (""best ... agencies"")",Claude,2,2,0,0
+"Category prompts (""best ... agencies"")",Grok,2,2,0,0
+Branded prompts (company named in the prompt),ChatGPT,5,5,5,3
+Branded prompts (company named in the prompt),Perplexity,5,5,5,5
+Branded prompts (company named in the prompt),Gemini,5,5,5,5
+Branded prompts (company named in the prompt),Claude,5,5,5,4
+Branded prompts (company named in the prompt),Grok,5,5,5,5
+Contact-data purchase prompt,ChatGPT,1,1,1,1
+Contact-data purchase prompt,Perplexity,1,1,1,1
+Contact-data purchase prompt,Gemini,1,1,0,0
+Contact-data purchase prompt,Claude,1,1,1,1
+Contact-data purchase prompt,Grok,1,1,1,1
+Informational prompts,ChatGPT,2,2,0,0
+Informational prompts,Perplexity,2,2,0,0
+Informational prompts,Gemini,2,2,0,0
+Informational prompts,Claude,2,2,0,0
+Informational prompts,Grok,2,2,0,1

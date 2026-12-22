@@ -1,0 +1,7 @@
+scope,level,prompt_runs,distinct_items,cited_by_one_engine,one_engine_pct,cited_by_two_or_more,two_or_more_pct,cited_by_all_four,all_four_pct
+All projects,URL,474,17483,15265,87.3,2218,12.7,26,0.1
+All projects,Domain,474,15026,12171,81.0,2855,19.0,55,0.4
+Daily-scan project,URL,364,13585,11873,87.4,1712,12.6,19,0.1
+Daily-scan project,Domain,364,11702,9477,81.0,2225,19.0,39,0.3
+Single-scan projects,URL,110,3898,3392,87.0,506,13.0,7,0.2
+Single-scan projects,Domain,110,3324,2694,81.0,630,19.0,16,0.5
